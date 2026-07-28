@@ -1,0 +1,4 @@
+- Change stats saving to JSON format or something more easily viewed.
+- Automate inputting new experiments [experiment_info, initialising the model, initialising the optimiser and loss criterion, etc].
+- Add more models and test for optimal hyperparameters.
+- Add saving the model weights as well.
