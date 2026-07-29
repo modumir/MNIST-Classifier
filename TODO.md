@@ -11,6 +11,12 @@
 
 **Added this in a print, could potentially add more to the barplots to show mean as a dotted line and std as a shaded area around the line**
 
-- [ ] Add mean and std to bar plots.
-- [ ] Automate inputting new experiments [experiment_info, initialising the model, initialising the optimiser and loss criterion, etc].
+- [x] ~~Add mean and std to bar plots.~~
+
+- [x] ~~Automate inputting new experiments [experiment_info, initialising the model, initialising the optimiser and loss criterion, etc].~~
+
 - [ ] Add more models and test for optimal hyperparameters.
+
+**experiment with grid search, type-II maximum likelihood, genetic algorithm, shotgun searching, etc.**
+
+- [ ] Look at different plots for recall and precision.
