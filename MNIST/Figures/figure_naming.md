@@ -41,5 +41,11 @@ pr_2.png
 ### Raw stats (accuracy, precision, recall) are saved as:
 
 ```
-stats.pickle
+stats.csv
+```
+
+### Model weights are saved as:
+
+```
+weights.pth
 ```
