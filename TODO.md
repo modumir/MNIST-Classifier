@@ -15,8 +15,15 @@
 
 - [x] ~~Automate inputting new experiments [experiment_info, initialising the model, initialising the optimiser and loss criterion, etc].~~
 
-- [ ] Add more models and test for optimal hyperparameters.
+- [x] ~~Add more models and test for optimal hyperparameters.~~
 
-**experiment with grid search, type-II maximum likelihood, genetic algorithm, shotgun searching, etc.**
+**Implemented grid search and shotgun searching from first principles. Decided there was no need for genetic as only one hyperparameter I could effectively optimise.**
+
+- [x] ~~Save optimal models.~~
+
 
 - [ ] Look at different plots for recall and precision.
+
+- [ ] Add swarm plot for guesses for each digit (e.g. out of all the test images for 1, what did the model predict for each one?).
+
+- [ ] Look into implementing type-II maximum likelihood (stretch goal).
