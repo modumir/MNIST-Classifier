@@ -42,4 +42,4 @@ To run experiments, use the `Model.ipynb` and follow the in-notebook instruction
 
 Here are some example outputs:
 
-![Training curve](MNIST/Figures/example_plots/tc_3.png) ![Precision recall](MNIST/Figures/example_plots/pr_5.png)
+![Training curve](MNIST/Figures/example_plots/tc_3.png) ![Precision recall](MNIST/Figures/example_plots/pr_5.png) ![Swarm plot](MNIST/Figures/example_plots/swarm_0.png)

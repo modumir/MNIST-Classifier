@@ -22,8 +22,14 @@
 - [x] ~~Save optimal models.~~
 
 
-- [ ] Look at different plots for recall and precision.
+- [x] ~~Look at different plots for recall and precision.~~
 
-- [ ] Add swarm plot for guesses for each digit (e.g. out of all the test images for 1, what did the model predict for each one?).
+** None found that were better for this specific scenario.**
+
+- [x] ~~Add swarm plot for guesses for each digit (e.g. out of all the test images for 1, what did the model predict for each one?).~~
+
+- [x] ~~Change shotgun to decrease temperature over time.~~
+
+**Added anealing temperature so shotgun explores more at the beggning and slows down as it has seen more of the loss landscape resulting in higher probability of finding global maxima/minima.**
 
 - [ ] Look into implementing type-II maximum likelihood (stretch goal).
