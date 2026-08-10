@@ -32,7 +32,7 @@
 
 **Added anealing temperature so shotgun explores more at the beggning and slows down as it has seen more of the loss landscape resulting in higher probability of finding global maxima/minima.**
 
-- [x] Upload report.
+- [x] ~~Upload report.~~
 
 - [ ] Refactor files in repo and add more metrics, such as F1 (stretch goal).
 
